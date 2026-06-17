@@ -2,7 +2,7 @@
 Finder
 Safari
 Terminal
-Windsurf
+Devin
 zen-panel
 
 # [quit] - Apps to keep running (used by Quit apps button)
